@@ -5,6 +5,11 @@ image: "/images/test klebs.png"
 order: 1
 page-layout: full
 css: styles.css
+format: 
+  html:
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
 ---
 
 ::: justified-text

@@ -7,6 +7,10 @@ page-layout: full
 format: 
   html:
     css: styles.css
+    link-external-newwindow: true
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
 listing: 
     contents: "pages/*.qmd"
     type: grid

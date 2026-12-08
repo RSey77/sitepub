@@ -7,6 +7,11 @@ order: 3
 page-layout: full
 execute:
   fig-align: center
+format: 
+  html:
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
 ---
 
 ![](/images/viacomp1.png){.invert-dark .invert-light fig-align="center"}

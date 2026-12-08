@@ -6,7 +6,11 @@ description: "Interactive Data Story (Narrative Dashboard), Authored: 2026"
 order: 2
 page-layout: full
 image: "/images/GIST_outline.png"
-format: html
+format: 
+  html:
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
 execute:
   echo: false
   warning: false

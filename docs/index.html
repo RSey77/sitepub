@@ -315,11 +315,11 @@ main.content {
   position: relative;
   overflow: visible !important;
   width: 100vw;
-  height: 77vh; 
+  height: 72vh; 
   margin-left: calc(-50vw + 50%);
   margin-right: calc(-50vw + 50%);
   background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), 
-              url('images/home_banner.png') no-repeat center center;
+              url('images/test no background.png') no-repeat center bottom;
   background-size: cover;
   display: flex;
   flex-direction: column;
@@ -327,6 +327,13 @@ main.content {
   justify-content: center;
   text-align: center;
   border-bottom: 0.8px solid #a39c93;
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    background-size: 170% auto; 
+    background-position: center bottom; 
+  }
 }
 
 .hero-banner .custom-tooltip {
@@ -350,6 +357,11 @@ main.content {
 
 .hero-banner:hover .custom-tooltip {
   display: block !important;
+}
+
+body.quarto-light .hero-banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), 
+                    url('images/home_banner_light.png');
 }
 
 .hero-buttons {
@@ -384,7 +396,7 @@ main.content {
 
 </style>
 <div class="hero-banner">
-<p><span class="custom-tooltip"><em>Trichoderma</em> sp. and <em>Bacillus</em> sp.</span></p>
+<p><span class="custom-tooltip light-content">Taken by site author for Ferran Lab</span> <span class="custom-tooltip dark-content">Taken by site author for Taliaferro Lab</span></p>
 </div>
 <div style="height: 15px;">
 

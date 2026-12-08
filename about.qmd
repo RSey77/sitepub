@@ -4,6 +4,12 @@ title-block-banner: false
 sidebar: false
 page-layout: full 
 toc: false
+format: 
+  html:
+    link-external-newwindow: true
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
 about:
   template: jolla
 ---

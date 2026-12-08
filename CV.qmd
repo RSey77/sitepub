@@ -8,6 +8,9 @@ format:
   html:
     toc: false
     link-external-newwindow: true
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
 ---
 
 ::: {style="display: flex; justify-content: center; margin: 20px 0;"}

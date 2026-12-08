@@ -11,16 +11,14 @@
   text-align: justify;
 }
 
-body.quarto-dark .hero-banner {
-  filter: invert(1) brightness(0.8);
+body.quarto-light .custom-tooltip.dark-content,
+body.quarto-dark .custom-tooltip.light-content {
+  display: none !important;
 }
+
 
 body.quarto-dark .quarto-listing-container-grid .card-img-top {
   filter: invert(1);
-}
-
-body.quarto-light .hero-banner {
-  filter: invert(0) opacity(0.8); 
 }
 
 body.quarto-light .quarto-listing-container-grid .card-img-top {

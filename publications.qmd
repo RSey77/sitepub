@@ -8,6 +8,9 @@ toc: false
 format: 
   html:
     link-external-newwindow: true
+    include-in-header:
+      - text: |
+          <meta name="robots" content="noindex">
 ---
 
 ::: {style="max-width: 500px; margin: 5px auto; text-align: center; padding: 6px;"}
@@ -32,7 +35,7 @@ total citations 192 · h-index 6 · i10-index 5
 
   - **2023**
   - 
-    1.  **Pending citation update:** A systems serology study investigating correlates of protection against *Vibrio cholerae* infection.
+    1.  Wiens, K.E., Iyer, A.S., Bhuiyan, T.R., Lu, L.L., Cizmeci, D., Gorman, M.J., Yuan, D., **Seykora, R.**, Ryan, E.T., Calderwood, S.B., et al. Predicting *Vibrio cholerae* infection and symptomatic disease: a systems serology study. The Lancet Microbe 4, e228–e235. 2023. [https://doi.org/10.1016/S2666-5247(22)00391-3](https://www.thelancet.com/journals/lanmic/article/PIIS2666-5247(22)00391-3/fulltext){target="_blank" rel="noopener noreferrer"}
   - 6
   - [![](/images/Cite1.png)](/extra_pages/placeholder.qmd){.no-icon target="_blank"}
 
@@ -48,7 +51,7 @@ total citations 192 · h-index 6 · i10-index 5
 
   - **2020**
   - 
-    3.  Charles, R.C., Kelly, M., Tam, J.M., Akter, A., (& 27 others including **Seykora R.**, Harris J.B., and Ryan E.T.) (2020). Humans Surviving Cholera Develop Antibodies against Vibrio cholerae O-Specific Polysaccharide That Inhibit Pathogen Motility. mBio 11. [https://doi.org/10.1128/mbio.02847-20](https://journals.asm.org/doi/full/10.1128/mbio.02847-20){target="_blank" rel="noopener noreferrer"}
+    3.  Charles, R.C., Kelly, M., Tam, J.M., Akter, A., (& 27 others including **Seykora R.**, Harris J.B., and Ryan E.T.) (2020). Humans Surviving Cholera Develop Antibodies against *Vibrio cholerae* O-Specific Polysaccharide That Inhibit Pathogen Motility. mBio 11. [https://doi.org/10.1128/mbio.02847-20](https://journals.asm.org/doi/full/10.1128/mbio.02847-20){target="_blank" rel="noopener noreferrer"}
   - 28
   - [![](/images/Cite3.png)](/files/Post%20cholera%20anti-OSP%20antibodies%20that%20inhibit%20motility.pdf){.no-icon target="_blank"}
 
@@ -68,7 +71,7 @@ total citations 192 · h-index 6 · i10-index 5
 
   - **2019**
   - 
-    5.  Weil, A.A., **Seykora, R.**, and Harris, J.B. (2019). Vibrio cholerae at the Intersection of Immunity and the Microbiome. mSphere. [https://doi.org/10.1128/mSphere.00597-19](https://journals.asm.org/doi/full/10.1128/msphere.00597-19){target="_blank" rel="noopener noreferrer"}
+    5.  Weil, A.A., **Seykora, R.**, and Harris, J.B. (2019). *Vibrio cholerae* at the Intersection of Immunity and the Microbiome. mSphere. [https://doi.org/10.1128/mSphere.00597-19](https://journals.asm.org/doi/full/10.1128/msphere.00597-19){target="_blank" rel="noopener noreferrer"}
   - 51
   - [![](/images/Cite5.png)](/files/V%20cholerae%20Immunity%20and%20the%20Microbiome.pdf){.no-icon target="_blank"}
 
@@ -78,7 +81,7 @@ total citations 192 · h-index 6 · i10-index 5
 
   - 
 
-    6.  **Pending citation update:** A study investigating the presence of *Vibrio cholerae*-killing antibodies in young children and the impact on protection from future infection
+    6.  **Pending citation update:** A study investigating the presence of *Vibrio cholerae*-killing antibodies in young children and the degree to which they predict protection from future infection
 
   - 20
 
